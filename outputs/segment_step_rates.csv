@@ -1,0 +1,36 @@
+dimension,segment,step,step_conversion,sessions_entering
+device,desktop,Viewed item,0.21450450364215906,208942
+device,desktop,Added to cart,0.19612218032530845,44819
+device,desktop,Began checkout,0.7271899886234358,8790
+device,desktop,Added payment,0.6077909887359199,6392
+device,desktop,Purchased,0.5902187902187902,3885
+device,mobile,Viewed item,0.21301812340678145,143185
+device,mobile,Added to cart,0.1992393692010098,30501
+device,mobile,Began checkout,0.7362185288793813,6077
+device,mobile,Added payment,0.6209208761734466,4474
+device,mobile,Purchased,0.5968322534197265,2778
+device,tablet,Viewed item,0.2124468882779305,8002
+device,tablet,Added to cart,0.1888235294117647,1700
+device,tablet,Began checkout,0.7476635514018691,321
+device,tablet,Added payment,0.6333333333333333,240
+device,tablet,Purchased,0.5394736842105263,152
+medium,cpc,Viewed item,0.2028428736073761,15618
+medium,cpc,Added to cart,0.17834595959595959,3168
+medium,cpc,Began checkout,0.6920353982300885,565
+medium,cpc,Added payment,0.5524296675191815,391
+medium,cpc,Purchased,0.5972222222222222,216
+medium,direct,Viewed item,0.21181658059646052,83459
+medium,direct,Added to cart,0.19866500735377304,17678
+medium,direct,Began checkout,0.716116173120729,3512
+medium,direct,Added payment,0.5964214711729622,2515
+medium,direct,Purchased,0.582,1500
+medium,organic,Viewed item,0.20953916037804968,122841
+medium,organic,Added to cart,0.18395493395493395,25740
+medium,organic,Began checkout,0.7203801478352693,4735
+medium,organic,Added payment,0.5678686602169452,3411
+medium,organic,Purchased,0.5926690758905524,1937
+medium,referral,Viewed item,0.22180593161639695,63524
+medium,referral,Added to cart,0.20738112136266856,14090
+medium,referral,Began checkout,0.7539356605065024,2922
+medium,referral,Added payment,0.666817975487971,2203
+medium,referral,Purchased,0.5976855003403676,1469

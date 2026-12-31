@@ -1,0 +1,59 @@
+{
+  "sessions": 360129,
+  "users": 270154,
+  "purchase_sessions": 4033,
+  "transactions": 4451,
+  "revenue_usd": 307640.0,
+  "aov_usd": 69.11705234778701,
+  "revenue_per_purchase_session": 76.28068435407884,
+  "conversion_rate_pct": 1.1198764887026593,
+  "date_from": "2020-11-01",
+  "date_to": "2021-01-31",
+  "days": 92,
+  "biggest_dropoff_step": "Added to cart",
+  "biggest_dropoff_pct": 80.28044663723708,
+  "segment_tests": {
+    "Device": {
+      "chi2": 3.4780572779264882,
+      "p_value": 0.1756909771275879
+    },
+    "Channel": {
+      "chi2": 553.3871685874292,
+      "p_value": 2.3725634849136974e-117
+    },
+    "New vs returning": {
+      "chi2": 2327.3602088481794,
+      "p_value": 0.0
+    },
+    "Country": {
+      "chi2": 2.180847766935365,
+      "p_value": 0.5357306092879219
+    }
+  },
+  "avg_week1_retention_pct": 4.7755830219088145,
+  "repeat_purchase_rate_pct": 6.8341437061048085,
+  "buyers": 3702,
+  "rfm_customers": 3702,
+  "top20_customer_revenue_share_pct": 53.11532960603302,
+  "model": {
+    "train_until": "2021-01-08",
+    "test_sessions": 92049,
+    "test_purchase_rate_pct": 0.7724146921748198,
+    "logit_roc_auc": 0.9649704830444001,
+    "logit_pr_auc": 0.2119716560226773,
+    "xgb_roc_auc": 0.9658796345956515,
+    "xgb_pr_auc": 0.2090079338677854,
+    "xgb_top10_capture_pct": 92.12376933895922,
+    "logit_top10_capture_pct": 92.40506329113924,
+    "top_feature": "item_views"
+  },
+  "top_opportunity": {
+    "step": "Added payment",
+    "current_rate_pct": 61.36322708445885,
+    "benchmark_rate_pct": 66.68179754879709,
+    "benchmark_segment": "referral (medium)",
+    "revenue_gain_if_benchmark_usd": 26664.259612633916,
+    "sessions_entering_per_day": 120.71739130434783,
+    "priority": 1.0
+  }
+}

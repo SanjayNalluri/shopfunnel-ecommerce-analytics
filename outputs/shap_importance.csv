@@ -1,0 +1,16 @@
+feature,mean_abs_shap
+item_views,2.5256822
+session_number_c,0.6827367
+viewed_item,0.5717472
+added_to_cart,0.34648025
+is_returning,0.20871562
+is_weekend,0.17626256
+medium_g_direct,0.1534219
+medium_g_referral,0.07709116
+medium_g_(data deleted),0.05141735
+country_g_United States,0.047739204
+medium_g_organic,0.03981593
+country_g_Canada,0.03813377
+country_g_other,0.028834604
+medium_g_cpc,0.027104758
+country_g_India,0.0236178
