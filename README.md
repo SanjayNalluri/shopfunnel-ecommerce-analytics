@@ -5,7 +5,7 @@
 ShopFunnel analyses 360,129 real sessions from the Google Merchandise Store (GA4 sample data in BigQuery)
 and turns them into a ranked, revenue-backed action plan, shown in an interactive Streamlit dashboard.
 
-🔗 **Live dashboard:** _add your Streamlit link here_
+🔗 **Live dashboard:** https://shopfunnel-analytics.streamlit.app
 
 ---
 
