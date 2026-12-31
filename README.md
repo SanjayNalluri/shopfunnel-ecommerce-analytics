@@ -5,6 +5,8 @@
 ShopFunnel analyses 360,129 real sessions from the Google Merchandise Store (GA4 sample data in BigQuery)
 and turns them into a ranked, revenue-backed action plan, shown in an interactive Streamlit dashboard.
 
+**Author:** Sanjay Nalluri, IIT Kharagpur
+
 🔗 **Live dashboard:** https://shopfunnel-analytics.streamlit.app
 
 ---
@@ -78,3 +80,9 @@ streamlit run app.py
 - Revenue gains are modelled estimates of what a fix could be worth, not observed sales.
 - The A/B planner designs a test; no experiment was run on real customers.
 - The sample records almost no purchases in the first days of November, so early-November conversion looks lower than the rest of the period.
+
+## Author
+
+**Sanjay Nalluri**
+B.Tech (Hons.) Industrial & Systems Engineering, IIT Kharagpur
+GitHub: [SanjayNalluri](https://github.com/SanjayNalluri)
